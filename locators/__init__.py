@@ -1,0 +1,5 @@
+from locators.auth_locators import AuthLocators
+from locators.feed_locators import FeedLocators
+from locators.main_page_locators import MainPageLocators
+from locators.profile_locators import ProfileLocators
+from locators.recovery_locators import RecoveryLocators
