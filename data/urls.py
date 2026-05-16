@@ -1,0 +1,10 @@
+class Urls:
+    BASE = "https://qa-stellarburgers.education-services.ru"
+    MAIN = f"{BASE}/"
+    LOGIN = f"{BASE}/login"
+    FORGOT_PASSWORD = f"{BASE}/forgot-password"
+    RESET_PASSWORD = f"{BASE}/reset-password"
+    PROFILE = f"{BASE}/account/profile"
+    ORDER_HISTORY = f"{BASE}/account/order-history"
+    FEED = f"{BASE}/feed"
+    API = f"{BASE}/api"
